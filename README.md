@@ -4,7 +4,7 @@ This repository hosts the **Transformer-Based Spatial Modeling & Feature Extract
 
 The objective of this pipeline is to evaluate how global self-attention mechanisms capture fine-grained hand morphology compared to traditional CNN baselines, and to serve as an optimized spatial feature cache for upstream temporal sequence models.
 
-## 🛠️ My Role & Contributions
+## Contributions
 Within this project, I owned the design, optimization, and evaluation of the transformer-family spatial modeling architectures, which include:
 - **Vision Transformer (ViT-B/16) Implementation:** Re-engineered the classification head for 29-class ASL Alphabet recognition, managing both comprehensive full fine-tuning and parameter-efficient training regimes.
 - **Convolutional Vision Transformer (CvT-13) Integration:** Implemented the hybrid architecture via Hugging Face/timm, leveraging convolutional token embeddings and convolutional projections to combine local spatial inductive biases with global self-attention.
